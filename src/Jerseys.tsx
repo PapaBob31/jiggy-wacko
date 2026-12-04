@@ -14,10 +14,10 @@ export default function Page() {
 		{
 			id: "jTPp5",
 			name: "JERSEY 1",
-      imgData: [
-        { url: "/assets/black-jersey-1.webp", width: "1254", heigth: "1254" },
-        { url: "/assets/black-jersey-1-back.webp", width: "1080", heigth: "1080" }
-      ],
+			imgData: [
+				{ url: "/assets/black-jersey-1.webp", width: "1254", heigth: "1254" },
+				{ url: "/assets/black-jersey-1-back.webp", width: "1080", heigth: "1080" }
+			],
 			for: ["MEN", "WOMEN"],
 			color: "BLACK",
 			price: 20000,
@@ -27,10 +27,10 @@ export default function Page() {
 		{
 			id: "o3gcN",
 			name: "JERSEY 2",
-		  imgData: [
-        { url: "/assets/black-jersey-1.webp", width: "1254", heigth: "1254" },
-        { url: "/assets/black-jersey-1-back.webp", width: "1080", heigth: "1080" }
-      ],
+			imgData: [
+				{ url: "/assets/black-jersey-1.webp", width: "1254", heigth: "1254" },
+				{ url: "/assets/black-jersey-1-back.webp", width: "1080", heigth: "1080" }
+			],
 			for: ["MEN", "WOMEN"],
 			color: "BLACK",
 			price: 20000,
@@ -40,10 +40,10 @@ export default function Page() {
 		{
 			id: "l0rL7",
 			name: "JERSEY 3",
-      imgData: [
-        { url: "/assets/red-jersey-1.webp", width: "1080", heigth: "1080" },
-        { url: "/assets/red-jersey-1-back.webp", width: "1080", heigth: "1080" }
-      ],
+			imgData: [
+				{ url: "/assets/red-jersey-1.webp", width: "1080", heigth: "1080" },
+				{ url: "/assets/red-jersey-1-back.webp", width: "1080", heigth: "1080" }
+			],
 			for: ["MEN", "WOMEN"],
 			color: "RED",
 			price: 20000,
@@ -53,10 +53,10 @@ export default function Page() {
 		{
 			id: "Dsj1l",
 			name: "JERSEY 4",
-      imgData: [
-        { url: "/assets/black-jersey-3.webp", width: "1254", heigth: "1254" },
-        { url: "/assets/black-jersey-1-back.webp", width: "1080", heigth: "1080" }
-      ],
+			imgData: [
+				{ url: "/assets/black-jersey-3.webp", width: "1254", heigth: "1254" },
+				{ url: "/assets/black-jersey-1-back.webp", width: "1080", heigth: "1080" }
+			],
 			for: ["MEN", "WOMEN"],
 			color: "BLACK",
 			price: 20000,
@@ -66,10 +66,10 @@ export default function Page() {
 		{
 			id: "3ZO5m",
 			name: "JERSEY 5",
-      imgData: [
-        { url: "/assets/red-jersey-1.webp", width: "1080", heigth: "1080" },
-        { url: "/assets/red-jersey-1-back.webp", width: "1080", heigth: "1080" }
-      ],
+			imgData: [
+				{ url: "/assets/red-jersey-1.webp", width: "1080", heigth: "1080" },
+				{ url: "/assets/red-jersey-1-back.webp", width: "1080", heigth: "1080" }
+			],
 			for: ["MEN", "WOMEN"],
 			color: "RED",
 			price: 20000,
@@ -80,9 +80,9 @@ export default function Page() {
 			id: "gJzXX",
 			name: "JERSEY 6",
 			imgData: [
-        { url: "/assets/black-jersey-4.webp", width: "1080", heigth: "1080" },
-        { url: "/assets/black-jersey-1-back.webp", width: "1080", heigth: "1080" }
-      ],
+				{ url: "/assets/black-jersey-4.webp", width: "1080", heigth: "1080" },
+				{ url: "/assets/black-jersey-1-back.webp", width: "1080", heigth: "1080" }
+			],
 			for: ["MEN", "WOMEN"],
 			color: "BLACK",
 			price: 20000,
@@ -93,9 +93,9 @@ export default function Page() {
 			id: "LNgzt",
 			name: "JERSEY 7",
 			imgData: [
-        { url: "/assets/red-jersey-1.webp", width: "1080", heigth: "1080" },
-        { url: "/assets/red-jersey-1-back.webp", width: "1080", heigth: "1080" }
-      ],
+				{ url: "/assets/red-jersey-1.webp", width: "1080", heigth: "1080" },
+				{ url: "/assets/red-jersey-1-back.webp", width: "1080", heigth: "1080" }
+			],		
 			for: ["MEN", "WOMEN"],
 			color: "RED",
 			price: 20000,
@@ -106,11 +106,11 @@ export default function Page() {
 			id: "Qzpz6",
 			name: "JERSEY 8",
 			imgData: [
-        { url: "/assets/red-jersey-1.webp", width: "1080", heigth: "1080" },
-        { url: "/assets/red-jersey-1-back.webp", width: "1080", heigth: "1080" }
-      ],
+				{ url: "/assets/jiggy-leopard-print.webp", width: "1080", heigth: "1080" },
+				{ url: "/assets/jiggy-leopard-print-1.webp", width: "1080", heigth: "1080" }
+			],
 			for: ["MEN", "WOMEN"],
-			color: "RED",
+			color: "BLACK",
 			price: 20000,
 			description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
 			sizes: ["S", "M", "L", "XL", "2XL"]
@@ -119,9 +119,9 @@ export default function Page() {
 			id: "iE9mw",
 			name: "JERSEY 9",
 			imgData: [
-        { url: "/assets/red-jersey-1.webp", width: "1080", heigth: "1080" },
-        { url: "/assets/red-jersey-1-back.webp", width: "1080", heigth: "1080" }
-      ],
+				{ url: "/assets/red-jersey-1.webp", width: "1080", heigth: "1080" },
+				{ url: "/assets/red-jersey-1-back.webp", width: "1080", heigth: "1080" }
+			],
 			for: ["MEN", "WOMEN"],
 			color: "RED",
 			price: 20000,
@@ -130,11 +130,10 @@ export default function Page() {
 		},
 		{
 			id: "gNkVv",
-			name: "JERSEY 10",
+			name: "Custom 88 Jersey",
 			imgData: [
-        { url: "/assets/red-jersey-1.webp", width: "1080", heigth: "1080" },
-        { url: "/assets/red-jersey-1-back.webp", width: "1080", heigth: "1080" }
-      ],
+				{ url: "/assets/custom-88-jersey.webp", width: "1080", heigth: "1080" },
+			],
 			for: ["MEN", "WOMEN"],
 			color: "RED",
 			price: 20000,
@@ -156,8 +155,8 @@ export default function Page() {
           className="object-cover lg:object-top object-top-right absolute z-10 block inset-0 w-full h-full" />
 				{<div className="bg-linear-to-r sm:from-black from-black/50 from-10% lg:to-60% to-50% to-transparent inset-0 absolute z-10"></div>}
 				<div className="sm:px-10 px-5 absolute sm:bottom-20 bottom-0 z-20 text-white mb-4 xl:w-[40vw] sm:w-[60vw] w-[80vw]">
-					<div className="font-black-ops xl:text-3xl lg:text-2xl sm:text-lg text-base font-semibold sm:mb-4 mb-2">INTRODUCING</div>
-					<div className="font-black-ops tracking-wide xl:text-3xl lg:text-2xl sm:text-lg text-base font-semibold text-neutral-200 leading-none"><i>Jiggy Wacko</i> X REJICORE</div>
+					<div className="font-black-ops xl:text-3xl lg:text-2xl sm:text-lg text-base font-semibold sm:mb-4 mb-2 tracking-wider">INTRODUCING</div>
+					<div className="font-black-ops tracking-wider xl:text-3xl lg:text-2xl sm:text-lg text-base font-semibold text-neutral-200 leading-none"><i>Jiggy Wacko</i> X REJICORE</div>
 					<div className="font-black-ops xl:text-7xl text-5xl tracking-widest font-semibold leading-none">JERSEYS</div>
 					<p className="text-neutral-300 xl:mt-3 sm:mt-2 mt-1 sm:text-base text-sm">
 						Tired of Seeing Strangers rock your look at every game?

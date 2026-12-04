@@ -15,7 +15,7 @@ export interface ProductData {
  * 5. Add Search functionality
  */
 
-export type FILTER = "" | "MEN" | "WOMEN" | "WHITE" | "BLACK" | "GREY" | "RED"
+export type FILTER = "" | "MEN" | "WOMEN" | "WHITE" | "BLACK" | "GREY" | "RED" | "PINK"
 
 
 export interface FilterButtonProps {

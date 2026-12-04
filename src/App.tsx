@@ -577,8 +577,8 @@ export default function LandingPage() {
                   height={cloth.height}
                   className="bg-neutral-500 block hover:scale-125 duration-300 w-full sm:h-50 h-40 object-cover" />
               </div>
-              <h3 className="uppercase text-gray-700 mt-2">{cloth.name}</h3>
-              <p className="text-gray-500 font-medium">₦{cloth.price.toLocaleString()}</p>
+              <h3 className="uppercase text-gray-900 mt-2">{cloth.name}</h3>
+              <p className="text-gray-600 font-medium">₦{cloth.price.toLocaleString()}</p>
             </li>
           ))}
         </motion.ul>

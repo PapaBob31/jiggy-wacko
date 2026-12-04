@@ -20,12 +20,12 @@ function Header() {
                             <X color="white" size={20} strokeWidth="4"/>
                         </button>
                     </div>
-                    <a href="/" className="block xl:p-0 p-2 mb-2 hover:bg-neutral-800">HOME</a>
-                    <a href="/jerseys" className="block xl:p-0 p-2 mb-2 hover:bg-neutral-800">JERSEYS</a>
-                    <a href="/shirts" className="block xl:p-0 p-2 mb-2 hover:bg-neutral-800">SHIRTS</a>
-                    <a href="/joggers" className="block xl:p-0 p-2 mb-2 hover:bg-neutral-800">JOGGERS</a>
-                    <a href="/jeans" className="block xl:p-0 p-2 mb-2 hover:bg-neutral-800">JEANS</a>
-                    <a href="/caps" className="block xl:p-0 p-2 mb-2 hover:bg-neutral-800">CAPS</a>
+                    <a href="/" className="block xl:p-0 p-2 mb-2 hover:bg-neutral-800" onClick={()=>setSmScreenMenuVisible(false)}>HOME</a>
+                    <a href="/jerseys" className="block xl:p-0 p-2 mb-2 hover:bg-neutral-800" onClick={()=>setSmScreenMenuVisible(false)}>JERSEYS</a>
+                    <a href="/shirts" className="block xl:p-0 p-2 mb-2 hover:bg-neutral-800" onClick={()=>setSmScreenMenuVisible(false)}>SHIRTS</a>
+                    <a href="/joggers" className="block xl:p-0 p-2 mb-2 hover:bg-neutral-800" onClick={()=>setSmScreenMenuVisible(false)}>JOGGERS</a>
+                    <a href="/jeans" className="block xl:p-0 p-2 mb-2 hover:bg-neutral-800" onClick={()=>setSmScreenMenuVisible(false)}>JEANS</a>
+                    <a href="/caps" className="block xl:p-0 p-2 mb-2 hover:bg-neutral-800" onClick={()=>setSmScreenMenuVisible(false)}>CAPS</a>
                 </nav>
             </div>
             <button className="xl:hidden block cursor-pointer" onClick={() => setSmScreenMenuVisible(true)}>
