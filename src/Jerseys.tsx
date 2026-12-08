@@ -13,7 +13,7 @@ export default function Page() {
 	const productsData: ProductData[] = [
 		{
 			id: "jTPp5",
-			name: "JERSEY 1",
+			name: "RETRO DESIGN JERSEY 1",
 			imgData: [
 				{ url: "/assets/black-jersey-1.webp", width: "1254", heigth: "1254" },
 				{ url: "/assets/black-jersey-1-back.webp", width: "1080", heigth: "1080" }
@@ -25,21 +25,8 @@ export default function Page() {
 			sizes: ["S", "M", "L", "XL", "2XL"], // "1254" x "1254" "1080" x "1080"
 		},
 		{
-			id: "o3gcN",
-			name: "JERSEY 2",
-			imgData: [
-				{ url: "/assets/black-jersey-1.webp", width: "1254", heigth: "1254" },
-				{ url: "/assets/black-jersey-1-back.webp", width: "1080", heigth: "1080" }
-			],
-			for: ["MEN", "WOMEN"],
-			color: "BLACK",
-			price: 20000,
-			description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
-			sizes: ["S", "M", "L", "XL", "2XL"]
-		},
-		{
 			id: "l0rL7",
-			name: "JERSEY 3",
+			name: "RETRO DESIGN JERSEY 2",
 			imgData: [
 				{ url: "/assets/red-jersey-1.webp", width: "1080", heigth: "1080" },
 				{ url: "/assets/red-jersey-1-back.webp", width: "1080", heigth: "1080" }
@@ -52,7 +39,7 @@ export default function Page() {
 		},
 		{
 			id: "Dsj1l",
-			name: "JERSEY 4",
+			name: "RETRO DESIGN JERSEY 3",
 			imgData: [
 				{ url: "/assets/black-jersey-3.webp", width: "1254", heigth: "1254" },
 				{ url: "/assets/black-jersey-1-back.webp", width: "1080", heigth: "1080" }
@@ -64,21 +51,18 @@ export default function Page() {
 			sizes: ["S", "M", "L", "XL", "2XL"]
 		},
 		{
-			id: "3ZO5m",
-			name: "JERSEY 5",
-			imgData: [
-				{ url: "/assets/red-jersey-1.webp", width: "1080", heigth: "1080" },
-				{ url: "/assets/red-jersey-1-back.webp", width: "1080", heigth: "1080" }
-			],
+			id: "Q13UX",
+			description: "Built for those who wear colour with confidence. Crafted in Bright red colour with a subtle lion print for signifying bravery",
+			name: `JIGGY LION PRINT JERSEY`,
 			for: ["MEN", "WOMEN"],
 			color: "RED",
-			price: 20000,
-			description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
+			price: 15000,
+      		imgData: [{ url: "/assets/lion-jersey.webp", width: "", heigth: "" }],
 			sizes: ["S", "M", "L", "XL", "2XL"]
 		},
 		{
 			id: "gJzXX",
-			name: "JERSEY 6",
+			name: "RETRO DESIGN JERSEY 4",
 			imgData: [
 				{ url: "/assets/black-jersey-4.webp", width: "1080", heigth: "1080" },
 				{ url: "/assets/black-jersey-1-back.webp", width: "1080", heigth: "1080" }
@@ -90,21 +74,8 @@ export default function Page() {
 			sizes: ["S", "M", "L", "XL", "2XL"]
 		},
 		{
-			id: "LNgzt",
-			name: "JERSEY 7",
-			imgData: [
-				{ url: "/assets/red-jersey-1.webp", width: "1080", heigth: "1080" },
-				{ url: "/assets/red-jersey-1-back.webp", width: "1080", heigth: "1080" }
-			],		
-			for: ["MEN", "WOMEN"],
-			color: "RED",
-			price: 20000,
-			description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
-			sizes: ["S", "M", "L", "XL", "2XL"]
-		},
-		{
 			id: "Qzpz6",
-			name: "JERSEY 8",
+			name: "CUSTOM LEOPARD PRINT JERSEY",
 			imgData: [
 				{ url: "/assets/jiggy-leopard-print.webp", width: "1080", heigth: "1080" },
 				{ url: "/assets/jiggy-leopard-print-1.webp", width: "1080", heigth: "1080" }
@@ -116,21 +87,8 @@ export default function Page() {
 			sizes: ["S", "M", "L", "XL", "2XL"]
 		},
 		{
-			id: "iE9mw",
-			name: "JERSEY 9",
-			imgData: [
-				{ url: "/assets/red-jersey-1.webp", width: "1080", heigth: "1080" },
-				{ url: "/assets/red-jersey-1-back.webp", width: "1080", heigth: "1080" }
-			],
-			for: ["MEN", "WOMEN"],
-			color: "RED",
-			price: 20000,
-			description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
-			sizes: ["S", "M", "L", "XL", "2XL"]
-		},
-		{
 			id: "gNkVv",
-			name: "Custom 88 Jersey",
+			name: "CUSTOM 88 JERSEY",
 			imgData: [
 				{ url: "/assets/custom-88-jersey.webp", width: "1080", heigth: "1080" },
 			],

@@ -312,17 +312,6 @@ export default function Page() {
       		imgData: [{ url: "/assets/jiggy-boy-long.webp", width: "", heigth: "" }],
 			sizes: ["S", "M", "L", "XL", "2XL"]
 		},
-		{
-			id: "Q13UX",
-			description: "Built for those who wear colour with confidence. Crafted in Bright red colour with a subtle lion print for signifying bravery",
-			name: `JIGGY LION PRINT`,
-			for: ["MEN", "WOMEN"],
-			color: "RED",
-			price: 15000,
-      		imgData: [{ url: "/assets/lion-jersey.webp", width: "", heigth: "" }],
-			sizes: ["S", "M", "L", "XL", "2XL"]
-		},
-		
 	]
 	const [productsToDisplay, filter, setFilter] = useProductFilters(productsData) as [ProductData[], FILTER, (arg: FILTER)=>void]
 
