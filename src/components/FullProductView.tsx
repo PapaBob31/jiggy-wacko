@@ -35,27 +35,29 @@ export default function FullProductView({data, closeView} : {data: ProductData; 
           <X size={20} className="text-white"/>
         </button>
         <img src={mainDisplayUrl} className="flex-1 min-h-50 self-center"/>
-        <div className="flex items-center justify-center gap-2 pb-2 px-4 self-center flex-none">
-          {data.imgData.map((data, i) => (
-            <button key={i} className={`rounded-lg border-2 ${mainDisplayUrl === data.url ? "border-neutral-600" : "border-gray-200"} cursor-pointer bg-neutral-200`}
-              onClick={()=>setMainDisplayUrl(data.url)}>
-              <img src={data.url} className="w-30 rounded-lg"/>
-            </button>
-          ))}
-        </div>
+        {data.imgData.length > 1 && (
+          <div className="flex items-center justify-center gap-2 pb-2 px-4 self-center flex-none">
+            {data.imgData.map((data, i) => (
+              <button key={i} className={`rounded-lg border-2 ${mainDisplayUrl === data.url ? "border-neutral-600" : "border-gray-200"} cursor-pointer bg-neutral-200`}
+                onClick={()=>setMainDisplayUrl(data.url)}>
+                <img src={data.url} className="w-30 rounded-lg"/>
+              </button>
+            ))}
+          </div>
+        )}
         <div className="bg-white w-full rounded-t-3xl flex-none p-4 min-h-[220px] flex justify-between flex-col">
           <div className="flex justify-between items-center">
             <h2 className="text-lg font-semibold">{data.name}</h2>
-            <b className="text-gray-700 font-medium">₦{data.price.toLocaleString()}</b>
+            <b className="text-gray-800 font-medium">₦{data.price.toLocaleString()}</b>
           </div>
-          <p className="sm:w-[80%] w-[90%] text-gray-800 my-2">
+          <p className="sm:w-[85%] w-[90%] text-gray-800 my-2">
             {data.description}
           </p>
           {data.sizes && (<>
             <h3 className="font-semibold mb-2">Select Size</h3>
             <ul className="flex justify-start gap-2 mb-4">
               {data.sizes.map(size => (
-                <li>
+                <li key={size}>
                   <button
                     onClick={() => chooseProductSize(size)}
                     className={`p-1 min-w-8 rounded-sm cursor-pointer border
