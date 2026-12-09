@@ -13,7 +13,8 @@ function Header() {
                 <input type="text" placeholder="search wears..." className="outline-none w-full"/>
             </div>
             <div className={`top-0 right-0 ${ smScreenMenuVisible ? "translate-x-0 backdrop-blur-sm" : "max-xl:translate-x-full" }
-                    duration-300 fixed xl:static xl:flex gap-8 font-semibold xl:w-fit w-screen bg-transparent xl:h-fit h-screen`}>
+                duration-300 fixed xl:static xl:flex gap-8 font-semibold xl:w-fit w-screen bg-transparent xl:h-fit h-screen`}
+            >
                 <nav className={`top-0 right-0 x:py-0 py-4 absolute xl:static xl:flex gap-8 font-semibold xl:w-full w-[70vw] bg-black h-full`}>
                     <div className="flex justify-end items-start xl:hidden">
                         <button className="block cursor-pointer p-2 hover:bg-neutral-800" onClick={() => setSmScreenMenuVisible(false)}>
@@ -37,7 +38,7 @@ function Header() {
 export default function Root() {
     return (<>
         <Header/>
-        <main>
+        <main className="overflow-x-hidden">
             <Outlet/>
         </main>
     </>)
