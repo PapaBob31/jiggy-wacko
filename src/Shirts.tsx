@@ -91,7 +91,7 @@ export const productsData: ProductData[] = [
 	{
 		id: "9BpOK",
 		name: "RICH AND WACKO T-SHIRT",
-      		imgData: [{ url: "/assets/rich-and-wacko-rt.webp", width: "", heigth: "" }, {url: "/assets/white-shirt-back.webp", width: "", heigth: ""}],
+      	imgData: [{ url: "/assets/rich-and-wacko-rt.webp", width: "", heigth: "" }],
 		for: ["MEN", "WOMEN"],
 		color: "WHITE",
 		description: "Designed with a relaxed yet structured fit that flatters without feeling restrictive.",
@@ -101,7 +101,7 @@ export const productsData: ProductData[] = [
 	{
 		id: "5Bp1K",
 		name: "RICH AND WACKO T-SHIRT BROWN",
-      		imgData: [{ url: "/assets/rich-and-wacko-bb.webp", width: "", heigth: "" }, {url: "/assets/white-shirt-back.webp", width: "", heigth: ""}],
+      	imgData: [{ url: "/assets/rich-and-wacko-bb.webp", width: "", heigth: "" }],
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		description: "Designed with a relaxed yet structured fit that flatters without feeling restrictive.",
@@ -111,7 +111,7 @@ export const productsData: ProductData[] = [
 	{
 		id: "6epOY",
 		name: "RICH AND WACKO T-SHIRT RED",
-      		imgData: [{ url: "/assets/rich-and-wacko-rb.webp", width: "", heigth: "" }, {url: "/assets/white-shirt-back.webp", width: "", heigth: ""}],
+      	imgData: [{ url: "/assets/rich-and-wacko-rb.webp", width: "", heigth: "" }],
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		description: "Designed with a relaxed yet structured fit that flatters without feeling restrictive.",
