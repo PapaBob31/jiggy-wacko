@@ -46,6 +46,7 @@ export default function Page() {
 						product={product}
 						selectProduct={setSelectedProduct}
 						key={product.id}
+						id={product.id}
 						listStyling="flex flex-nowrap overflow-x-hidden w-full sm:h-60 h-45"
 					/>
 				))}
