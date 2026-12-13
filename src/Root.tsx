@@ -47,12 +47,13 @@ function Header() {
                             <X color="white" size={20} strokeWidth="4"/>
                         </button>
                     </div>
-                    <a href="/" className="block xl:p-0 p-2 mb-2 xl:mb-0 hover:bg-neutral-800" onClick={()=>setSmScreenMenuVisible(false)}>HOME</a>
-                    <a href="/jerseys" className="block xl:p-0 p-2 mb-2 xl:mb-0 hover:bg-neutral-800" onClick={()=>setSmScreenMenuVisible(false)}>JERSEYS</a>
-                    <a href="/shirts" className="block xl:p-0 p-2 mb-2 xl:mb-0 hover:bg-neutral-800" onClick={()=>setSmScreenMenuVisible(false)}>SHIRTS</a>
-                    <a href="/joggers" className="block xl:p-0 p-2 mb-2 xl:mb-0 hover:bg-neutral-800" onClick={()=>setSmScreenMenuVisible(false)}>JOGGERS</a>
-                    <a href="/jeans" className="block xl:p-0 p-2 mb-2 xl:mb-0 hover:bg-neutral-800" onClick={()=>setSmScreenMenuVisible(false)}>JEANS</a>
-                    <a href="/caps" className="block xl:p-0 p-2 mb-2 xl:mb-0 hover:bg-neutral-800" onClick={()=>setSmScreenMenuVisible(false)}>CAPS</a>
+                    <a href="/" className="block xl:p-0 p-2 mb-2 xl:mb-0 max-sm:hover:bg-neutral-800" onClick={()=>setSmScreenMenuVisible(false)}>HOME</a>
+                    <a href="/jerseys" className="block xl:p-0 p-2 mb-2 xl:mb-0 max-sm:hover:bg-neutral-800" onClick={()=>setSmScreenMenuVisible(false)}>JERSEYS</a>
+                    <a href="/shirts" className="block xl:p-0 p-2 mb-2 xl:mb-0 max-sm:hover:bg-neutral-800" onClick={()=>setSmScreenMenuVisible(false)}>SHIRTS</a>
+                    <a href="/joggers" className="block xl:p-0 p-2 mb-2 xl:mb-0 max-sm:hover:bg-neutral-800" onClick={()=>setSmScreenMenuVisible(false)}>JOGGERS</a>
+                    <a href="/jeans" className="block xl:p-0 p-2 mb-2 xl:mb-0 max-sm:hover:bg-neutral-800" onClick={()=>setSmScreenMenuVisible(false)}>JEANS</a>
+                    <a href="/two-piece" className="block xl:p-0 p-2 mb-2 xl:mb-0 max-sm:hover:bg-neutral-800" onClick={()=>setSmScreenMenuVisible(false)}>TWO-PIECE</a>
+                    <a href="/caps" className="block xl:p-0 p-2 mb-2 xl:mb-0 max-sm:hover:bg-neutral-800" onClick={()=>setSmScreenMenuVisible(false)}>CAPS</a>
                     <div className="xl:p-0 p-2 xl:mb-0 mb-2"><ThemeToggle/></div>
                 </nav>
             </div>
