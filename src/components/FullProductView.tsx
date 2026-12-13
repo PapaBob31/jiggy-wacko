@@ -28,7 +28,7 @@ export default function FullProductView({data, closeView} : {data: ProductData; 
     <section className="fixed bg-black/50 inset-0 w-full z-50">
       <div
         className={`flex flex-col items-start justify-between sm:w-[35vw] sm:min-w-120 w-full sm:h-[95vh] h-full
-        sm:mt-4 relative mx-auto sm:rounded-3xl overflow-y-auto bg-neutral-300 dark:bg-neutral-800`
+        sm:mt-4 relative mx-auto sm:rounded-3xl overflow-y-auto bg-neutral-300 dark:bg-neutral-600`
       }>
         <button className="absolute top-4 left-4 bg-neutral-900/50 items-center flex justify-center p-2 rounded-full cursor-pointer"
           onClick={closeView}>
