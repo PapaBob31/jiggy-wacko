@@ -10,8 +10,8 @@ import useProductFilters from "./hooks/useProductFilter.ts";
 export const productsData: ProductData[] = [
 	{
 		id: "pMTxo",
-		name: "GREY JOGGERS",
-      imgData: [{ url: "/assets/grey-joggers.webp", width: "736", heigth: "873"}],
+		name: "JW GREY SLIM JOGGERS",
+      	imgData: [{ url: "/assets/grey-joggers.webp", width: "736", heigth: "873"}],
 		for: ["MEN", "WOMEN"],
 		color: "GREY",
 		price: 20000,
@@ -19,9 +19,9 @@ export const productsData: ProductData[] = [
 		sizes: ["32", "34", "36", "38", "40"]
 	},
     {
-      id: "8T47S",
-      name: "BLACK JOGGERS",
-      imgData: [{url: "/assets/black-joggers.webp", width: "853", heigth: "892"}],
+		id: "8T47S",
+		name: "JW BLACK SLIM JOGGERS",
+		imgData: [{url: "/assets/black-joggers.webp", width: "853", heigth: "892"}],
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		price: 20000,
@@ -51,6 +51,7 @@ export default function Page() {
 						product={product}
 						selectProduct={setSelectedProduct}
 						key={product.id}
+						id={product.id}
 						listStyling="flex flex-nowrap overflow-x-hidden w-full min-h-60 h-[20vw]"
 					/>
 				))}

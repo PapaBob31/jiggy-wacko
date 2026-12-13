@@ -5,7 +5,9 @@ import { type ProductData } from "../types"
 // `-translate-x-[100%] -translate-x-[200%] -translate-x-[300%] -translate-x-[400%]
 // translate-x-[100%] translate-x-[200%] translate-x-[300%]translate-x-[400%]`
 
-export default function ProductCard({ product, selectProduct, listStyling } : {product: ProductData, selectProduct: (arg: ProductData|null)=>void, listStyling: string}) {
+export default function ProductCard(
+    { product, selectProduct, listStyling, id } : {product: ProductData, selectProduct: (arg: ProductData|null)=>void, listStyling: string, id: string}
+) {
     const [slidesMoved, setSlidesMoved] = useState(0);
 
     function moveSlidesRight() {
@@ -16,7 +18,7 @@ export default function ProductCard({ product, selectProduct, listStyling } : {p
         setSlidesMoved(slidesMoved => slidesMoved - 1)
     }
     return (
-        <li className="cursor-pointer relative">
+        <li className="cursor-pointer relative" id={id}>
             <div className="relative cursor-pointer" role="button" tabIndex={0} aria-label="Open shirt details" onClick={()=>selectProduct(product)}>
                 <ul className={listStyling}>
                     {product.imgData.map((data, i) => (
@@ -31,7 +33,7 @@ export default function ProductCard({ product, selectProduct, listStyling } : {p
                             <button key={i}
                                 className={`${Math.abs(slidesMoved) === i ? 
                                     "bg-black border-white" : 
-                                    "bg-white border-black"} border-[1px] sm:h-[8px] sm:w-[8px] h-[5px] w-[5px] rounded-full`
+                                    "bg-white border-black"} border-[1px] sm:h-[8px] sm:w-[8px] h-[6px] w-[6px] rounded-full`
                                 }
                             >
                             </button>
@@ -47,7 +49,7 @@ export default function ProductCard({ product, selectProduct, listStyling } : {p
                 >
                     <ChevronLeft className="text-neutral-600" size={18}/>
                 </button>
-                <button onClick={moveSlidesLeft} disabled={slidesMoved == product.imgData.length}
+                <button onClick={moveSlidesLeft} disabled={slidesMoved == -(product.imgData.length-1)}
                     className="absolute sm:top-[45%] top-[40%] sm:right-2 p-1 right-0 cursor-pointer"
                 >
                     <ChevronRight className="text-neutral-600" size={18}/>

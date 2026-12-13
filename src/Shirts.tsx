@@ -71,7 +71,7 @@ export const productsData: ProductData[] = [
 	{
 		id: "8d6UZ",
 		name: "GANGSTA BOY T-SHIRT",
-      		imgData: [{ url: "/assets/gangsta-boy.webp", width: "", heigth: "" }, {url: "/assets/black-shirt-back.webp", width: "", heigth: ""}],
+      	imgData: [{ url: "/assets/gangsta-boy.webp", width: "", heigth: "" }, {url: "/assets/black-shirt-back.webp", width: "", heigth: ""}],
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		description: "Designed with a relaxed yet structured fit that flatters without feeling restrictive.",
@@ -81,7 +81,7 @@ export const productsData: ProductData[] = [
 	{
 		id: "MkIvN",
 		name: "BORN WACKO T-SHIRT",
-      		imgData: [{ url: "/assets/born-wacko.webp", width: "", heigth: "" }, {url: "/assets/white-shirt-back.webp", width: "", heigth: ""}],
+      	imgData: [{ url: "/assets/born-wacko.webp", width: "", heigth: "" }, {url: "/assets/white-shirt-back.webp", width: "", heigth: ""}],
 		for: ["MEN", "WOMEN"],
 		color: "WHITE",
 		description: "Designed with a relaxed yet structured fit that flatters without feeling restrictive.",
@@ -155,7 +155,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "WHITE",
 		price: 15000,
-      		imgData: [{ url: "/assets/wacko-cat.webp", width: "", heigth: "" }, {url: "/assets/white-shirt-back.webp", width: "", heigth: ""}],
+      	imgData: [{ url: "/assets/wacko-cat.webp", width: "", heigth: "" }, {url: "/assets/white-shirt-back.webp", width: "", heigth: ""}],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -165,7 +165,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		price: 15000,
-      		imgData: [{ url: "/assets/jiggy-sharp-long.webp", width: "", heigth: "" }],
+      	imgData: [{ url: "/assets/jiggy-sharp-long.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -175,7 +175,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "PINK",
 		price: 15000,
-      		imgData: [{ url: "/assets/minimalist-print-bp-center.webp", width: "", heigth: "" }],
+      	imgData: [{ url: "/assets/minimalist-print-bp-center.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -185,7 +185,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "PINK",
 		price: 15000,
-      		imgData: [{ url: "/assets/minimalist-print-bp-right.webp", width: "", heigth: "" }],
+      	imgData: [{ url: "/assets/minimalist-print-bp-right.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -195,7 +195,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "WHITE",
 		price: 15000,
-      		imgData: [{ url: "/assets/minimalist-print-bw.webp", width: "", heigth: "" }],
+      	imgData: [{ url: "/assets/minimalist-print-bw.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -205,7 +205,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "WHITE",
 		price: 15000,
-      		imgData: [{ url: "/assets/minimalist-print-bw-right.webp", width: "", heigth: "" }],
+      	imgData: [{ url: "/assets/minimalist-print-bw-right.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -215,7 +215,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "PINK",
 		price: 15000,
-      		imgData: [{ url: "/assets/minimalist-print-bp.webp", width: "", heigth: "" }],
+      	imgData: [{ url: "/assets/minimalist-print-bp.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -225,7 +225,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		price: 15000,
-      		imgData: [{ url: "/assets/minimalist-print-wb-right.webp", width: "", heigth: "" }],
+      	imgData: [{ url: "/assets/minimalist-print-wb-right.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -235,7 +235,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		price: 15000,
-      		imgData: [{ url: "/assets/minimalist-print-wb.webp", width: "", heigth: "" }],
+      	imgData: [{ url: "/assets/minimalist-print-wb.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -245,7 +245,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		price: 15000,
-      		imgData: [{ url: "/assets/minimalist-print-yb-right.webp", width: "", heigth: "" }],
+      	imgData: [{ url: "/assets/minimalist-print-yb-right.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -255,7 +255,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		price: 15000,
-      		imgData: [{ url: "/assets/neo-tribal-print-lb-center.webp", width: "", heigth: "" }],
+      	imgData: [{ url: "/assets/neo-tribal-print-lb-center.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -265,7 +265,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		price: 15000,
-      		imgData: [{ url: "/assets/neo-tribal-print-lb.webp", width: "", heigth: "" }],
+      	imgData: [{ url: "/assets/neo-tribal-print-lb.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -275,7 +275,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		price: 15000,
-      		imgData: [{ url: "/assets/neo-tribal-print-ob.webp", width: "", heigth: "" }],
+      	imgData: [{ url: "/assets/neo-tribal-print-ob.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -285,7 +285,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		price: 15000,
-      		imgData: [{ url: "/assets/neo-tribal-print-rb-center.webp", width: "", heigth: "" }],
+      	imgData: [{ url: "/assets/neo-tribal-print-rb-center.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -295,7 +295,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		price: 15000,
-      		imgData: [{ url: "/assets/neo-tribal-print-rb.webp", width: "", heigth: "" }],
+      	imgData: [{ url: "/assets/neo-tribal-print-rb.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -305,7 +305,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		price: 15000,
-      		imgData: [{ url: "/assets/jiggy-boy-long.webp", width: "", heigth: "" }],
+      	imgData: [{ url: "/assets/jiggy-boy-long.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 ]
@@ -330,6 +330,7 @@ export default function Page() {
 						product={product}
 						selectProduct={setSelectedProduct}
 						key={product.id}
+						id={product.id}
 						listStyling="flex flex-nowrap overflow-x-hidden xl:h-[20vw] md:h-[30vw] sm:h-[35vw] h-[50vw]"
 					/>
 				))}

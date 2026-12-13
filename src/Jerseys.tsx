@@ -134,6 +134,7 @@ export default function Page() {
 						product={product}
 						selectProduct={setSelectedProduct}
 						key={product.id}
+						id={product.id}
 						listStyling="flex flex-nowrap overflow-x-hidden xl:h-[20vw] md:h-[30vw] sm:h-[35vw] h-[50vw]"
 					/>
 				))}

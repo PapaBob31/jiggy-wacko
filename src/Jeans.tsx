@@ -11,7 +11,7 @@ export const productsData: ProductData[] = [
 	{
 		id: "8RpJu",
 		name: "WACKO BOOTCUT JEANS",
-      		imgData: [{ url: "/assets/wacko-bootcut-jeans.webp", width: "1200", heigth: "1600"}],
+      	imgData: [{ url: "/assets/wacko-bootcut-jeans.webp", width: "1200", heigth: "1600"}],
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		description: "Designed to sit easily over boots or sneakers. Pair it with any of our tees for a sharper look",
@@ -21,7 +21,7 @@ export const productsData: ProductData[] = [
 	{
 		id: "lp0dp",
 		name: "MULTI-POCKET CARGO JEANS",
-      		imgData: [{ url: "/assets/multi-pocket-cargo-jeans.webp", width: "", heigth: "" }],
+      	imgData: [{ url: "/assets/multi-pocket-cargo-jeans.webp", width: "", heigth: "" }],
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		description: "Something extra for the cargo lovers. Designed with a relaxed yet structured fit that flatters without feeling restrictive.",
@@ -50,6 +50,7 @@ export default function Page() {
 						product={product}
 						selectProduct={setSelectedProduct}
 						key={product.id}
+						id={product.id}
 						listStyling="flex flex-nowrap overflow-x-hidden xl:h-[20vw] md:h-[30vw] sm:h-[35vw] h-[50vw]"
 					/>
 				))}
