@@ -12,8 +12,9 @@ import { productsData as jeansData } from "./Jeans.tsx"
 import { productsData as jerseysData } from "./Jerseys.tsx"
 import { productsData as joggersData } from "./Joggers.tsx"
 import { productsData as shirtsData } from "./Shirts.tsx"
+import { productsData as TwoPieceData } from "./TwoPiece.tsx"
 
-const allProducts: ProductData[] = [...jerseysData, ...shirtsData, ...joggersData, ...jeansData, ...capsData]
+const allProducts: ProductData[] = [...jerseysData, ...shirtsData, ...joggersData, ...jeansData, ...capsData, ...TwoPieceData]
 const allFilters: FILTER[] = ["MEN", "WOMEN", "WHITE", "BLACK", "GREY", "RED", "PINK"]
 
 /**
@@ -93,6 +94,7 @@ function SearchResults({ products }: { products: ProductData[] }) {
 						product={product}
 						selectProduct={setSelectedProduct}
 						key={`${product.id}-${product.name}`}
+						id={`${product.id}-${product.name}`}
 						listStyling="flex flex-nowrap overflow-x-hidden xl:h-[20vw] md:h-[30vw] sm:h-[35vw] h-[50vw]"
 					/>
 				))}
