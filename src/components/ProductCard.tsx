@@ -29,7 +29,11 @@ export default function ProductCard({ product, selectProduct, listStyling } : {p
                     <div className="w-full absolute bottom-1 flex justify-center gap-1">
                         {product.imgData.map((_data, i) => (
                             <button key={i}
-                                className={`${Math.abs(slidesMoved) === i ? "bg-black border-white" : "bg-white border-black"} border-[1px] h-[8px] w-[8px] rounded-full`}>
+                                className={`${Math.abs(slidesMoved) === i ? 
+                                    "bg-black border-white" : 
+                                    "bg-white border-black"} border-[1px] sm:h-[8px] sm:w-[8px] h-[5px] w-[5px] rounded-full`
+                                }
+                            >
                             </button>
                         ))}
                     </div>
