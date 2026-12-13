@@ -1,6 +1,6 @@
-import { Outlet, useNavigate, useSearchParams } from "react-router"
+import { Outlet, useNavigate, useSearchParams, useLocation } from "react-router"
 import { Search, Menu, X } from "lucide-react";
-import { useState, type FormEvent } from "react"
+import { useState, useEffect, type FormEvent } from "react"
 import ThemeToggle from "./components/ThemeToggle"
 
 function Header() {
@@ -8,6 +8,17 @@ function Header() {
     const navigate = useNavigate()
     const [searchParams] = useSearchParams()
     const currentQuery = searchParams.get("q") ?? ""
+    const { pathname, hash } = useLocation()
+
+    useEffect(() => {
+        if (!hash) return;
+        const id = hash.slice(1);
+        const target = document.getElementById(id)
+
+        if  (target) {
+            target.scrollIntoView({behavior: "smooth"})
+        }
+    }, [pathname, hash])
 
     function search(e: FormEvent<HTMLFormElement>) {
         e.preventDefault()
@@ -20,7 +31,7 @@ function Header() {
 
     return (
         <header className="w-screen sm:px-10 px-5 flex sm:gap-20 gap-5 items-center bg-black fixed top-0 py-2 text-white z-30">
-            <a href=""><img src="/assets/logo.png" className="w-12"/></a>
+            <a href="/"><img src="/assets/logo.png" className="w-12"/></a>
             <form role="search" onSubmit={search} key={currentQuery}
                 className="grow focus-within:bg-neutral-800 p-1 outline-1 outline-gray-500 rounded-3xl flex gap-2 items-center"
             >
