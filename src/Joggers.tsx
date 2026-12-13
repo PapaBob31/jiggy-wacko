@@ -7,32 +7,33 @@ import FilterButton from "./components/FilterButton.tsx";
 import useProductFilters from "./hooks/useProductFilter.ts";
 
 
-export default function Page() {
-	const [selectedProduct, setSelectedProduct] =  useState<null|ProductData>(null)
-	const availableFilters: FILTER[] = ["MEN", "WOMEN", "BLACK", "GREY"]
-
-	const productsData: ProductData[] = [
-		{
-			id: "pMTxo",
-			name: "GREY JOGGERS",
+export const productsData: ProductData[] = [
+	{
+		id: "pMTxo",
+		name: "GREY JOGGERS",
       imgData: [{ url: "/assets/grey-joggers.webp", width: "736", heigth: "873"}],
-			for: ["MEN", "WOMEN"],
-			color: "GREY",
-			price: 20000,
-			description: "Comfortable cotton fabric joggers for everyone and any occassion",
-			sizes: ["32", "34", "36", "38", "40"]
-		},
+		for: ["MEN", "WOMEN"],
+		color: "GREY",
+		price: 20000,
+		description: "Comfortable cotton fabric joggers for everyone and any occassion",
+		sizes: ["32", "34", "36", "38", "40"]
+	},
     {
       id: "8T47S",
       name: "BLACK JOGGERS",
       imgData: [{url: "/assets/black-joggers.webp", width: "853", heigth: "892"}],
-			for: ["MEN", "WOMEN"],
-			color: "BLACK",
-			price: 20000,
-			description: "Comfortable cotton fabric joggers for everyone and any occassion",
-			sizes: ["32", "34", "36", "38", "40"]
-		},
-	]
+		for: ["MEN", "WOMEN"],
+		color: "BLACK",
+		price: 20000,
+		description: "Comfortable cotton fabric joggers for everyone and any occassion",
+		sizes: ["32", "34", "36", "38", "40"]
+	},
+]
+
+export default function Page() {
+	const [selectedProduct, setSelectedProduct] =  useState<null|ProductData>(null)
+	const availableFilters: FILTER[] = ["MEN", "WOMEN", "BLACK", "GREY"]
+
 	const [productsToDisplay, filter, setFilter] = useProductFilters(productsData) as [ProductData[], FILTER, (arg: FILTER)=>void]
 
 	return (<>

@@ -209,7 +209,7 @@ function JoggersSection() {
     >
       <motion.div
         variants={joggersSectionVariants}
-        className="bg-gray-100 p-px relative"
+        className="bg-gray-100 dark:bg-neutral-800 p-px relative"
       >
         <div className="md:w-[80vw] md:mx-auto md:flex justify-between gap-4 py-8 items-center">
           <motion.img
@@ -224,7 +224,7 @@ function JoggersSection() {
             <p className="md:min-w-100 md:w-[30vw] mb-2 md:px-0 px-6 ">
               The perfect balance of loungewear comfort and streetwear style. Designed for slow mornings, long travels, and cozy weekends.
             </p>
-            <a className="bg-black text-white p-4 block w-fit mx-auto" href="/joggers">Explore Collection</a>
+            <a className="bg-black text-white dark:bg-white dark:text-black p-4 block w-fit mx-auto" href="/joggers">Explore Collection</a>
           </motion.div>
         </div>
       </motion.div>
@@ -244,7 +244,7 @@ function ModelsSection() {
         {/* <div></div> */}
         {/* <h3 className="font-stanlinist w-full text-center z-10 absolute top-6 text-gray-400 md:text-8xl sm:text-7xl max-sm:text-5xl">JIGGY WACKO</h3> */}
         <h3 className="font-bold w-full text-center md:text-6xl sm:text-5xl max-sm:text-2xl">SHOW OFF YOUR PERSONAL STYLE</h3>
-        <p className="text-center text-gray-600 lg:w-[50vw] zm:w-[70vw] w-[90vw] mx-auto sm:mt-4 mt-2">
+        <p className="text-center text-gray-600 dark:text-neutral-400 lg:w-[50vw] zm:w-[70vw] w-[90vw] mx-auto sm:mt-4 mt-2">
           We've got a wide range of unique designs such that anybody can find something that fits their aesthetic. So Whatever your style might be, We've got you!
         </p>
         <div className="relative z-20 flex justify-between items-end sm:mt-10 mt-5">
@@ -339,14 +339,14 @@ function Footer() {
         >
           <span>SEE OUR INSTAGRAM</span> <ArrowUpRight size={20}/>
         </motion.a>
-        <div className="bg-white flex md:flex-nowrap flex-wrap md:justify-between gap-4 text-neutral-500 rounded-lg md:px-8 md:pt-8 px-4 pt-4 md:pb-20 pb-8">
+        <div className="bg-white dark:bg-neutral-900 flex md:flex-nowrap flex-wrap md:justify-between gap-4 text-neutral-500 dark:text-neutral-400 rounded-lg md:px-8 md:pt-8 px-4 pt-4 md:pb-20 pb-8">
           <div className="max-md:w-[40%] max-sm:w-[45%] shrink-0">
             <motion.h2
               initial="hidden"
               whileInView="visible"
               variants={footerTextAnimations}
               viewport={{once: true}}
-              className="md:text-lg font-bold mb-2 text-black"
+              className="md:text-lg font-bold mb-2 text-black dark:text-white"
             >
               GENERAL
             </motion.h2>
@@ -374,7 +374,7 @@ function Footer() {
               whileInView="visible"
               variants={footerTextAnimations}
               viewport={{once: true}}
-              className="md:text-lg font-bold mb-2 text-black"
+              className="md:text-lg font-bold mb-2 text-black dark:text-white"
             >
               CUSTOMER SERVICE
             </motion.h2>
@@ -389,7 +389,7 @@ function Footer() {
           </div>
           <div className="max-md:w-[40%] max-sm:w-[45%] shrink-0">
             <motion.h2 initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}
-              className="md:text-lg font-bold mb-2 text-black"
+              className="md:text-lg font-bold mb-2 text-black dark:text-white"
             >
               SOCIAL MEDIA
             </motion.h2>
@@ -401,7 +401,11 @@ function Footer() {
             </ul>
           </div>
           <div className="max-md:w-[40%] max-sm:w-[45%] shrink-0">
-            <motion.h2 initial="hidden" whileInView="visible" variants={footerTextAnimations} className="text-lg font-bold mb-2 text-black">PRODUCTS</motion.h2>
+            <motion.h2 initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}} 
+             className="text-lg font-bold mb-2 text-black dark:text-white"
+            >
+              PRODUCTS
+            </motion.h2>
             <ul>
               <motion.li initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}><a href="">Jerseys</a></motion.li>
               <motion.li initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}><a href="">Tees</a></motion.li>
@@ -590,3 +594,5 @@ export default function LandingPage() {
     <Footer/>
   </>)
 }
+
+

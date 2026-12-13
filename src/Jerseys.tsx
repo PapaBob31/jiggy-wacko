@@ -6,99 +6,99 @@ import type { ProductData, FILTER } from "./types.ts";
 import FilterButton from "./components/FilterButton.tsx";
 import useProductFilters from "./hooks/useProductFilter.ts";
 
+export const productsData: ProductData[] = [
+	{
+		id: "jTPp5",
+		name: "RETRO DESIGN JERSEY 1",
+		imgData: [
+			{ url: "/assets/black-jersey-1.webp", width: "1254", heigth: "1254" },
+			{ url: "/assets/black-jersey-1-back.webp", width: "1080", heigth: "1080" }
+		],
+		for: ["MEN", "WOMEN"],
+		color: "BLACK",
+		price: 20000,
+		description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
+		sizes: ["S", "M", "L", "XL", "2XL"], // "1254" x "1254" "1080" x "1080"
+	},
+	{
+		id: "l0rL7",
+		name: "RETRO DESIGN JERSEY 2",
+		imgData: [
+			{ url: "/assets/red-jersey-1.webp", width: "1080", heigth: "1080" },
+			{ url: "/assets/red-jersey-1-back.webp", width: "1080", heigth: "1080" }
+		],
+		for: ["MEN", "WOMEN"],
+		color: "RED",
+		price: 20000,
+		description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
+		sizes: ["S", "M", "L", "XL", "2XL"]
+	},
+	{
+		id: "Dsj1l",
+		name: "RETRO DESIGN JERSEY 3",
+		imgData: [
+			{ url: "/assets/black-jersey-3.webp", width: "1254", heigth: "1254" },
+			{ url: "/assets/black-jersey-1-back.webp", width: "1080", heigth: "1080" }
+		],
+		for: ["MEN", "WOMEN"],
+		color: "BLACK",
+		price: 20000,
+		description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
+		sizes: ["S", "M", "L", "XL", "2XL"]
+	},
+	{
+		id: "Q13UX",
+		description: "Built for those who wear colour with confidence. Crafted in Bright red colour with a subtle lion print for signifying bravery",
+		name: `JIGGY LION PRINT JERSEY`,
+		for: ["MEN", "WOMEN"],
+		color: "RED",
+		price: 15000,
+      		imgData: [{ url: "/assets/lion-jersey.webp", width: "", heigth: "" }],
+		sizes: ["S", "M", "L", "XL", "2XL"]
+	},
+	{
+		id: "gJzXX",
+		name: "RETRO DESIGN JERSEY 4",
+		imgData: [
+			{ url: "/assets/black-jersey-4.webp", width: "1080", heigth: "1080" },
+			{ url: "/assets/black-jersey-1-back.webp", width: "1080", heigth: "1080" }
+		],
+		for: ["MEN", "WOMEN"],
+		color: "BLACK",
+		price: 20000,
+		description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
+		sizes: ["S", "M", "L", "XL", "2XL"]
+	},
+	{
+		id: "Qzpz6",
+		name: "CUSTOM LEOPARD PRINT JERSEY",
+		imgData: [
+			{ url: "/assets/jiggy-leopard-print.webp", width: "1080", heigth: "1080" },
+			{ url: "/assets/jiggy-leopard-print-1.webp", width: "1080", heigth: "1080" }
+		],
+		for: ["MEN", "WOMEN"],
+		color: "BLACK",
+		price: 20000,
+		description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
+		sizes: ["S", "M", "L", "XL", "2XL"]
+	},
+	{
+		id: "gNkVv",
+		name: "CUSTOM 88 JERSEY",
+		imgData: [
+			{ url: "/assets/custom-88-jersey.webp", width: "1080", heigth: "1080" },
+		],
+		for: ["MEN", "WOMEN"],
+		color: "RED",
+		price: 20000,
+		description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
+		sizes: ["S", "M", "L", "XL", "2XL"]
+	}
+]
+
 export default function Page() {
 	const [selectedProduct, setSelectedProduct] =  useState<null|ProductData>(null)
 	const availableFilters: FILTER[] = ["MEN", "WOMEN", "BLACK", "RED"]
-
-	const productsData: ProductData[] = [
-		{
-			id: "jTPp5",
-			name: "RETRO DESIGN JERSEY 1",
-			imgData: [
-				{ url: "/assets/black-jersey-1.webp", width: "1254", heigth: "1254" },
-				{ url: "/assets/black-jersey-1-back.webp", width: "1080", heigth: "1080" }
-			],
-			for: ["MEN", "WOMEN"],
-			color: "BLACK",
-			price: 20000,
-			description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
-			sizes: ["S", "M", "L", "XL", "2XL"], // "1254" x "1254" "1080" x "1080"
-		},
-		{
-			id: "l0rL7",
-			name: "RETRO DESIGN JERSEY 2",
-			imgData: [
-				{ url: "/assets/red-jersey-1.webp", width: "1080", heigth: "1080" },
-				{ url: "/assets/red-jersey-1-back.webp", width: "1080", heigth: "1080" }
-			],
-			for: ["MEN", "WOMEN"],
-			color: "RED",
-			price: 20000,
-			description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
-			sizes: ["S", "M", "L", "XL", "2XL"]
-		},
-		{
-			id: "Dsj1l",
-			name: "RETRO DESIGN JERSEY 3",
-			imgData: [
-				{ url: "/assets/black-jersey-3.webp", width: "1254", heigth: "1254" },
-				{ url: "/assets/black-jersey-1-back.webp", width: "1080", heigth: "1080" }
-			],
-			for: ["MEN", "WOMEN"],
-			color: "BLACK",
-			price: 20000,
-			description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
-			sizes: ["S", "M", "L", "XL", "2XL"]
-		},
-		{
-			id: "Q13UX",
-			description: "Built for those who wear colour with confidence. Crafted in Bright red colour with a subtle lion print for signifying bravery",
-			name: `JIGGY LION PRINT JERSEY`,
-			for: ["MEN", "WOMEN"],
-			color: "RED",
-			price: 15000,
-      		imgData: [{ url: "/assets/lion-jersey.webp", width: "", heigth: "" }],
-			sizes: ["S", "M", "L", "XL", "2XL"]
-		},
-		{
-			id: "gJzXX",
-			name: "RETRO DESIGN JERSEY 4",
-			imgData: [
-				{ url: "/assets/black-jersey-4.webp", width: "1080", heigth: "1080" },
-				{ url: "/assets/black-jersey-1-back.webp", width: "1080", heigth: "1080" }
-			],
-			for: ["MEN", "WOMEN"],
-			color: "BLACK",
-			price: 20000,
-			description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
-			sizes: ["S", "M", "L", "XL", "2XL"]
-		},
-		{
-			id: "Qzpz6",
-			name: "CUSTOM LEOPARD PRINT JERSEY",
-			imgData: [
-				{ url: "/assets/jiggy-leopard-print.webp", width: "1080", heigth: "1080" },
-				{ url: "/assets/jiggy-leopard-print-1.webp", width: "1080", heigth: "1080" }
-			],
-			for: ["MEN", "WOMEN"],
-			color: "BLACK",
-			price: 20000,
-			description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
-			sizes: ["S", "M", "L", "XL", "2XL"]
-		},
-		{
-			id: "gNkVv",
-			name: "CUSTOM 88 JERSEY",
-			imgData: [
-				{ url: "/assets/custom-88-jersey.webp", width: "1080", heigth: "1080" },
-			],
-			for: ["MEN", "WOMEN"],
-			color: "RED",
-			price: 20000,
-			description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
-			sizes: ["S", "M", "L", "XL", "2XL"]
-		}
-	]
 
 	const [productsToDisplay, filter, setFilter] = useProductFilters(productsData) as [ProductData[], FILTER, (arg: FILTER)=>void]
 

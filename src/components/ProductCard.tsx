@@ -20,7 +20,7 @@ export default function ProductCard({ product, selectProduct, listStyling } : {p
             <div className="relative cursor-pointer" role="button" tabIndex={0} aria-label="Open shirt details" onClick={()=>selectProduct(product)}>
                 <ul className={listStyling}>
                     {product.imgData.map((data, i) => (
-                        <li key={i} className={`bg-neutral-100 w-full h-full duration-300 shrink-0 ${slidesMoved < 0 ? "-" : ""}translate-x-[${100 * Math.abs(slidesMoved)}%]`}>
+                        <li key={i} className={`bg-neutral-100 dark:bg-neutral-300 w-full h-full duration-300 shrink-0 ${slidesMoved < 0 ? "-" : ""}translate-x-[${100 * Math.abs(slidesMoved)}%]`}>
                         <img className="h-[90%] w-auto mx-auto block" src={data.url} width={data.width} height={data.heigth} />
                         </li>
                     ))}
@@ -36,7 +36,7 @@ export default function ProductCard({ product, selectProduct, listStyling } : {p
                 )}
             </div>
             <h3 className="font-semibold mt-1 sm:text-base text-sm">{product.name}</h3>
-            <span className="text-neutral-800 sm:text-base text-sm">₦{product.price.toLocaleString()}</span>
+            <span className="text-neutral-800 dark:text-neutral-300 sm:text-base text-sm">₦{product.price.toLocaleString()}</span>
             {product.imgData.length > 1 && (<>
                 <button onClick={moveSlidesRight} disabled={slidesMoved == 0}
                     className="absolute sm:top-[45%] top-[40%] sm:left-2 left-0 p-1 cursor-pointer"

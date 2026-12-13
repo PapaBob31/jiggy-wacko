@@ -6,36 +6,36 @@ import FullProductView from "./components/FullProductView";
 import { type ProductData } from "./types";
 
 
-export default function Page() {
-	const [selectedProduct, setSelectedProduct] =  useState<null|ProductData>(null)
-
-	const productsData = [
-		{
-			id: "aT0N4",
-			name: "FOAM TRUCKER CAP",
+export const productsData: ProductData[] = [
+	{
+		id: "aT0N4",
+		name: "FOAM TRUCKER CAP",
       imgData: [
         { url: "/assets/brown-cap-sv.webp", width: "902", heigth: "902" },
         { url: "/assets/brown-cap-fv.webp", width: "894", heigth: "902" },
         { url: "/assets/brown-cap-bv.webp", width: "868", heigth: "900" }],
-			for: ["MEN", "WOMEN"],
-			color: "BLACK",
-			description: "One-size-fits-all adjustable plastic snapback closure ensures a snug, custom fit for practically anyone",
-			price: 7000
-		},
-		{
-			id: "cN32q",
-			name: "FOAM CAMO CAP",
+		for: ["MEN", "WOMEN"],
+		color: "BLACK",
+		description: "One-size-fits-all adjustable plastic snapback closure ensures a snug, custom fit for practically anyone",
+		price: 7000
+	},
+	{
+		id: "cN32q",
+		name: "FOAM CAMO CAP",
       imgData: [
         { url: "/assets/camo-cap-sv.webp", width: "904", heigth: "906" },
         { url: "/assets/camo-cap-fv.webp", width: "900", heigth: "900" },
         { url: "/assets/camo-cap-bv.webp", width: "868", heigth: "900" }
       ],
-			for: ["MEN", "WOMEN"],
-			color: "BLACK",
-			description: "One-size-fits-all adjustable plastic snapback closure ensures a snug, custom fit for practically anyone",
-			price: 7000
-		}
-	]
+		for: ["MEN", "WOMEN"],
+		color: "BLACK",
+		description: "One-size-fits-all adjustable plastic snapback closure ensures a snug, custom fit for practically anyone",
+		price: 7000
+	}
+]
+
+export default function Page() {
+	const [selectedProduct, setSelectedProduct] =  useState<null|ProductData>(null)
 
 	return (<>
 		<section className="sm:px-10 px-5 py-2 mt-22 sm:ml-10">

@@ -7,32 +7,33 @@ import useProductFilters from "./hooks/useProductFilter.ts"
 import FilterButton from "./components/FilterButton.tsx";
 
 
+export const productsData: ProductData[] = [
+	{
+		id: "8RpJu",
+		name: "WACKO BOOTCUT JEANS",
+      		imgData: [{ url: "/assets/wacko-bootcut-jeans.webp", width: "1200", heigth: "1600"}],
+		for: ["MEN", "WOMEN"],
+		color: "BLACK",
+		description: "Designed to sit easily over boots or sneakers. Pair it with any of our tees for a sharper look",
+		price: 35000,
+		sizes: ["L", "XL", "2XL"]
+	},
+	{
+		id: "lp0dp",
+		name: "MULTI-POCKET CARGO JEANS",
+      		imgData: [{ url: "/assets/multi-pocket-cargo-jeans.webp", width: "", heigth: "" }],
+		for: ["MEN", "WOMEN"],
+		color: "BLACK",
+		description: "Something extra for the cargo lovers. Designed with a relaxed yet structured fit that flatters without feeling restrictive.",
+		price: 35000,
+		sizes: ["L", "XL", "2XL"] // what are the sizes of jeans?
+	}
+]
+
 export default function Page() {
 	const [selectedProduct, setSelectedProduct] =  useState<null|ProductData>(null)
 	const availableFilters: FILTER[] = ["MEN", "WOMEN", "BLACK"]
 
-	const productsData: ProductData[] = [
-		{
-			id: "8RpJu",
-			name: "WACKO BOOTCUT JEANS",
-      		imgData: [{ url: "/assets/wacko-bootcut-jeans.webp", width: "1200", heigth: "1600"}],
-			for: ["MEN", "WOMEN"],
-			color: "BLACK",
-			description: "Designed to sit easily over boots or sneakers. Pair it with any of our tees for a sharper look",
-			price: 35000,
-			sizes: ["L", "XL", "2XL"]
-		},
-		{
-			id: "lp0dp",
-			name: "MULTI-POCKET CARGO JEANS",
-      		imgData: [{ url: "/assets/multi-pocket-cargo-jeans.webp", width: "", heigth: "" }],
-			for: ["MEN", "WOMEN"],
-			color: "BLACK",
-			description: "Something extra for the cargo lovers. Designed with a relaxed yet structured fit that flatters without feeling restrictive.",
-			price: 35000,
-			sizes: ["L", "XL", "2XL"] // what are the sizes of jeans?
-		}
-	]
 	const [productsToDisplay, filter, setFilter] = useProductFilters(productsData) as [ProductData[], FILTER, (arg: FILTER)=>void]
 
 	return (<>

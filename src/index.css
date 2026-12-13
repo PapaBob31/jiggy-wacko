@@ -1,7 +1,15 @@
 @import "tailwindcss";
 
+/* Dark mode is class-based: the "dark" class on <html> is set by the inline script in index.html and by src/theme.ts */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* "only" stops browsers from force-darkening the site with their own automatic dark mode */
 :root {
   color-scheme: light only;
+}
+
+:root.dark {
+  color-scheme: dark only;
 }
 
 @theme {
@@ -12,4 +20,12 @@
   --font-black-ops: "Black Ops One", system-ui;
   /*--font-rock-salt: "Rock Salt", cursive;*/
   --font-inter: "Inter", sans-serif;
+  /* Main page background in dark mode: not pure black, and dark enough that bg-neutral-100 product cards stand out */
+  --color-night: #121212;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-black dark:bg-night dark:text-neutral-100;
+  }
 }

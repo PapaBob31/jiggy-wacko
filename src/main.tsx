@@ -11,6 +11,7 @@ import ShirtsPage from "./Shirts.tsx"
 import JoggersPage from "./Joggers.tsx"
 import PageNotFound from "./404.tsx"
 import JeansPage from "./Jeans.tsx"
+import SearchPage from "./Search.tsx"
 
 
 
@@ -26,6 +27,7 @@ const router = createBrowserRouter([
       {path: "/shirts", Component: ShirtsPage},
       {path: "/joggers", Component: JoggersPage},
       {path: "/jeans", Component: JeansPage},
+      {path: "/search", Component: SearchPage},
       {path: "*", Component: PageNotFound}
     ]
   }
