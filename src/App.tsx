@@ -10,6 +10,7 @@ interface NewProductData {
   price: number;
   width: string;
   height: string;
+  productPageUrl: string;
 }
 
 
@@ -483,48 +484,53 @@ export default function LandingPage() {
   const newArrivals: NewProductData[] = [
     {
       id: "t6MFV",
-      description: "This is the peak of clothing right here. Trending casual wear that gets everyone looking",
+      description: "Relaxed Fit Linen-Blend Shirt & High-Waisted Shorts Set",
       name: `JW SLICK 💋 WEARS`,
       price: 20000,
       imgUrl: "/assets/vest-1.webp",
       width: "1024",
-      height: "1280"
+      height: "1280",
+      productPageUrl: "/shirts"
     },
     {
-      id: "iWoR3",
+      id: "K1pog",
       description: "This is the peak of clothing right here. Trending casual wear that gets everyone looking",
-      name: `JW Smiley head Tees`,
+      name: `JW Smiley T-Shirt`,
       price: 20000,
       imgUrl: "/assets/smiley-tee.webp",
       width: "1280",
-      height: "1227"
+      height: "1227",
+      productPageUrl: "/shirts"
     },
     {
-      id: "IoNcz",
+      id: "8d6UZ",
       description: "This is the peak of clothing right here. Trending casual wear that gets everyone looking",
-      name: `JW Don't Care tees`,
+      name: `GANGSTA BOY T-SHIRT`,
       price: 20000,
       imgUrl: "/assets/jw-dc-tee.webp",
       width: "1152",
-      height: "1280"
+      height: "1280",
+      productPageUrl: "/shirts"
     },
     {
-      id: "FpAtK",
+      id: "8T47S",
       description: "This is the peak of clothing right here. Trending casual wear that gets everyone looking",
-      name: `JW BLAC SLIM Joggers`,
+      name: `JW BLACK SLIM Joggers`,
       price: 20000,
       imgUrl: "/assets/black-joggers.webp",
       width: "853",
-      height: "982"
+      height: "982",
+      productPageUrl: "/shirts"
     },
     {
-      id: "WupMq",
+      id: "gJzXX",
+		  name: "RETRO DESIGN JERSEY 4",
       description: "This is the peak of clothing right here. Trending casual wear that gets everyone looking",
-      name: `JW x RJ BLAC JERSEY`,
       price: 20000,
       imgUrl: "/assets/jersey-8.webp",
       width: "1254",
-      height: "1254"
+      height: "1254",
+      productPageUrl: "/jerseys"
     },
     {
       id: "ByBJW",
@@ -533,7 +539,8 @@ export default function LandingPage() {
       price: 20000,
       imgUrl: "/assets/real-shi-tee.webp",
       width: "1416",
-      height: "1416"
+      height: "1416",
+      productPageUrl: "/shirts"
     }
   ]
 
@@ -574,13 +581,13 @@ export default function LandingPage() {
         >
           {newArrivals.map(cloth => (
             <li key={cloth.id} className="bg-linear-to-b shrink-0 from-neutral-400 to-neutral-100 p-2 rounded-lg sm:h-70 h-60 hover:shadow-gray-400 hover:shadow-sm cursor-pointer">
-              <div className="overflow-hidden w-full rounded-lg">
+              <a className="block overflow-hidden w-full rounded-lg" href={`${cloth.productPageUrl}#${cloth.id}`}>
                 <img
                   src={cloth.imgUrl}
                   width={cloth.width}
                   height={cloth.height}
                   className="bg-neutral-500 block hover:scale-125 duration-300 w-full sm:h-50 h-40 object-cover" />
-              </div>
+              </a>
               <h3 className="uppercase text-gray-900 mt-2">{cloth.name}</h3>
               <p className="text-gray-600 font-medium">₦{cloth.price.toLocaleString()}</p>
             </li>
@@ -594,5 +601,3 @@ export default function LandingPage() {
     <Footer/>
   </>)
 }
-
-
