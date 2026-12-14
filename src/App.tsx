@@ -304,6 +304,10 @@ const instagramLinkAnimation: Variants = {
 }
 
 function Footer() {
+  function contactUs() {
+    const encodedMessage = encodeURIComponent("Hello. I found you through your website. I would like to...");
+    window.open(`https://wa.me/${import.meta.env.VITE_VENDOR_PHONE_NUMBER}?text=${encodedMessage}`, '_blank')
+  }
   return (
     <motion.footer className="relative" initial="hidden" whileInView="visible" variants={footerSectionAnimation} viewport={{once: true}}>
       <img className="w-full h-full object-cover absolute inset-0 z-10" src="/assets/clothes.webp" width="4971" height="3320"/>
@@ -340,7 +344,7 @@ function Footer() {
         >
           <span>SEE OUR INSTAGRAM</span> <ArrowUpRight size={20}/>
         </motion.a>
-        <div className="bg-white dark:bg-neutral-900 flex md:flex-nowrap flex-wrap md:justify-between gap-4 text-neutral-500 dark:text-neutral-400 rounded-lg md:px-8 md:pt-8 px-4 pt-4 md:pb-20 pb-8">
+        <div className="bg-white dark:bg-neutral-900 flex md:flex-nowrap flex-wrap md:justify-between gap-4 text-neutral-500 dark:text-neutral-400 rounded-lg md:px-8 md:pt-8 px-4 pt-4 md:pb-16 pb-8">
           <div className="max-md:w-[40%] max-sm:w-[45%] shrink-0">
             <motion.h2
               initial="hidden"
@@ -365,7 +369,7 @@ function Footer() {
                 variants={footerTextAnimations}
                 viewport={{once: true}}
               >
-                <a href="">Contact Us</a>
+                <button onClick={contactUs} className="cursor-pointer">Contact Us</button>
               </motion.li>
             </ul>
           </div>
@@ -395,10 +399,10 @@ function Footer() {
               SOCIAL MEDIA
             </motion.h2>
             <ul>
-              <motion.li initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}><a href="">Instagram</a></motion.li>
-              <motion.li initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}><a href="">X</a></motion.li>
-              <motion.li initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}><a href="">Tiktok</a></motion.li>
-              <motion.li initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}><a href="">Snapchat</a></motion.li>
+              <motion.li initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}><a href="https://www.instagram.com/jiggywack" target='_blank'>Instagram</a></motion.li>
+              <motion.li initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}><a href="https://x.com/jiggywacko" target='_blank'>X</a></motion.li>
+              <motion.li initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}><a href="https://www.tiktok.com/@jiggy.wackoo" target='_blank'>Tiktok</a></motion.li>
+              <motion.li initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}><a href="https://www.snapchat.com/add/jiggy_wacko" target='_blank'>Snapchat</a></motion.li>
             </ul>
           </div>
           <div className="max-md:w-[40%] max-sm:w-[45%] shrink-0">
@@ -408,11 +412,12 @@ function Footer() {
               PRODUCTS
             </motion.h2>
             <ul>
-              <motion.li initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}><a href="">Jerseys</a></motion.li>
-              <motion.li initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}><a href="">Tees</a></motion.li>
-              <motion.li initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}><a href="">Joggers</a></motion.li>
-              <motion.li initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}><a href="">Jeans</a></motion.li>
-              <motion.li initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}><a href="">Caps</a></motion.li>
+              <motion.li initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}><a href="/jerseys">Jerseys</a></motion.li>
+              <motion.li initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}><a href="/shirts">Tees</a></motion.li>
+              <motion.li initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}><a href="/joggers">Joggers</a></motion.li>
+              <motion.li initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}><a href="/jeans">Jeans</a></motion.li>
+              <motion.li initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}><a href="/caps">Caps</a></motion.li>
+              <motion.li initial="hidden" whileInView="visible" variants={footerTextAnimations} viewport={{once: true}}><a href="/two-piece">Two Piece</a></motion.li>
             </ul>
           </div>
         </div>

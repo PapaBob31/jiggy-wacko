@@ -16,7 +16,7 @@ export const productsData: ProductData[] = [
 		],
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
-		price: 20000,
+		price: 35000,
 		description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
 		sizes: ["S", "M", "L", "XL", "2XL"], // "1254" x "1254" "1080" x "1080"
 	},
@@ -29,7 +29,7 @@ export const productsData: ProductData[] = [
 		],
 		for: ["MEN", "WOMEN"],
 		color: "RED",
-		price: 20000,
+		price: 35000,
 		description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
@@ -42,7 +42,7 @@ export const productsData: ProductData[] = [
 		],
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
-		price: 20000,
+		price: 35000,
 		description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
@@ -65,7 +65,7 @@ export const productsData: ProductData[] = [
 		],
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
-		price: 20000,
+		price: 35000,
 		description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
@@ -78,7 +78,7 @@ export const productsData: ProductData[] = [
 		],
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
-		price: 20000,
+		price: 35000,
 		description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
@@ -90,7 +90,7 @@ export const productsData: ProductData[] = [
 		],
 		for: ["MEN", "WOMEN"],
 		color: "RED",
-		price: 20000,
+		price: 35000,
 		description: "Bold, retro-inspired design crafted for classic, eye-catching streetwear style. Vibrant, fade-resistant color technology that stays sharp wash after wash",
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	}

@@ -15,7 +15,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "WHITE",
 		description: "Designed with a relaxed yet structured fit that flatters without feeling restrictive.",
-		price: 15000,
+		price: 20000,
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -25,7 +25,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "WHITE",
 		description: "Designed with a relaxed yet structured fit that flatters without feeling restrictive.",
-		price: 15000,
+		price: 20000,
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -35,7 +35,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		description: "Designed with a relaxed yet structured fit that flatters without feeling restrictive.",
-		price: 15000,
+		price: 20000,
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -45,7 +45,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		description: "Designed with a relaxed yet structured fit that flatters without feeling restrictive.",
-		price: 15000,
+		price: 20000,
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -55,7 +55,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		description: "Designed with a relaxed yet structured fit that flatters without feeling restrictive.",
-		price: 15000,
+		price: 20000,
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -65,7 +65,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "WHITE",
 		description: "Designed with a relaxed yet structured fit that flatters without feeling restrictive.",
-		price: 15000,
+		price: 20000,
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -75,7 +75,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		description: "Designed with a relaxed yet structured fit that flatters without feeling restrictive.",
-		price: 15000,
+		price: 20000,
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -85,7 +85,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "WHITE",
 		description: "Designed with a relaxed yet structured fit that flatters without feeling restrictive.",
-		price: 15000,
+		price: 20000,
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -95,7 +95,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "WHITE",
 		description: "Designed with a relaxed yet structured fit that flatters without feeling restrictive.",
-		price: 15000,
+		price: 20000,
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -105,7 +105,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		description: "Designed with a relaxed yet structured fit that flatters without feeling restrictive.",
-		price: 15000,
+		price: 20000,
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -115,7 +115,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
 		description: "Designed with a relaxed yet structured fit that flatters without feeling restrictive.",
-		price: 15000,
+		price: 20000,
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -125,7 +125,7 @@ export const productsData: ProductData[] = [
 		for: ["MEN", "WOMEN"],
 		color: "PINK",
 		description: "Designed with a relaxed yet structured fit that flatters without feeling restrictive.",
-		price: 15000,
+		price: 20000,
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
 	{
@@ -134,7 +134,7 @@ export const productsData: ProductData[] = [
 		name: `JW REAL SHI TEES`,
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
-		price: 15000,
+		price: 20000,
 		imgData: [{url: "/assets/real-shi-tee.webp", width: "", heigth: ""}],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
@@ -144,7 +144,7 @@ export const productsData: ProductData[] = [
 		name: `JW SMILEY T-SHIRT`,
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
-		price: 15000,
+		price: 20000,
 		imgData: [{url: "/assets/smiley-tee.webp", width: "", heigth: ""}],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
@@ -154,7 +154,7 @@ export const productsData: ProductData[] = [
 		name: `WACKO CAT T-SHIRT`,
 		for: ["MEN", "WOMEN"],
 		color: "WHITE",
-		price: 15000,
+		price: 20000,
       	imgData: [{ url: "/assets/wacko-cat.webp", width: "", heigth: "" }, {url: "/assets/white-shirt-back.webp", width: "", heigth: ""}],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
@@ -164,7 +164,7 @@ export const productsData: ProductData[] = [
 		name: `WACKO SHARP LONG`,
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
-		price: 15000,
+		price: 20000,
       	imgData: [{ url: "/assets/jiggy-sharp-long.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
@@ -174,7 +174,7 @@ export const productsData: ProductData[] = [
 		name: `MINIMALIST PRINT BP CENTER ALIGNED`,
 		for: ["MEN", "WOMEN"],
 		color: "PINK",
-		price: 15000,
+		price: 20000,
       	imgData: [{ url: "/assets/minimalist-print-bp-center.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
@@ -184,7 +184,7 @@ export const productsData: ProductData[] = [
 		name: `MINIMALIST PRINT BP RIGHT ALIGNED` ,
 		for: ["MEN", "WOMEN"],
 		color: "PINK",
-		price: 15000,
+		price: 20000,
       	imgData: [{ url: "/assets/minimalist-print-bp-right.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
@@ -194,7 +194,7 @@ export const productsData: ProductData[] = [
 		name: `MINIMALIST PRINT BLACK ON WHITE`,
 		for: ["MEN", "WOMEN"],
 		color: "WHITE",
-		price: 15000,
+		price: 20000,
       	imgData: [{ url: "/assets/minimalist-print-bw.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
@@ -204,7 +204,7 @@ export const productsData: ProductData[] = [
 		name: `MINIMALIST PRINT BW RIGHT ALIGNED`,
 		for: ["MEN", "WOMEN"],
 		color: "WHITE",
-		price: 15000,
+		price: 20000,
       	imgData: [{ url: "/assets/minimalist-print-bw-right.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
@@ -214,7 +214,7 @@ export const productsData: ProductData[] = [
 		name: `MINIMALIST PRINT BLACK ON PINK`,
 		for: ["MEN", "WOMEN"],
 		color: "PINK",
-		price: 15000,
+		price: 20000,
       	imgData: [{ url: "/assets/minimalist-print-bp.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
@@ -224,7 +224,7 @@ export const productsData: ProductData[] = [
 		name: `MINIMALIST PRINT WB RIGHT ALIGNED`,
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
-		price: 15000,
+		price: 20000,
       	imgData: [{ url: "/assets/minimalist-print-wb-right.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
@@ -234,7 +234,7 @@ export const productsData: ProductData[] = [
 		name: `MINIMALIST PRINT WHITE ON BLACK`,
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
-		price: 15000,
+		price: 20000,
       	imgData: [{ url: "/assets/minimalist-print-wb.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
@@ -244,7 +244,7 @@ export const productsData: ProductData[] = [
 		name: `MINIMALIST PRINT YB RIGHT ALIGNED`,
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
-		price: 15000,
+		price: 20000,
       	imgData: [{ url: "/assets/minimalist-print-yb-right.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
@@ -254,7 +254,7 @@ export const productsData: ProductData[] = [
 		name: `NEO-TRIBAL PRINT LB CENTER ALIGNED`,
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
-		price: 15000,
+		price: 20000,
       	imgData: [{ url: "/assets/neo-tribal-print-lb-center.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
@@ -264,7 +264,7 @@ export const productsData: ProductData[] = [
 		name: `NEO-TRIBAL PRINT LEMON ON BLACK`,
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
-		price: 15000,
+		price: 20000,
       	imgData: [{ url: "/assets/neo-tribal-print-lb.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
@@ -274,7 +274,7 @@ export const productsData: ProductData[] = [
 		name: `NEO-TRIBAL PRINT ORANGE ON BLACK`,
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
-		price: 15000,
+		price: 20000,
       	imgData: [{ url: "/assets/neo-tribal-print-ob.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
@@ -284,7 +284,7 @@ export const productsData: ProductData[] = [
 		name: `NEO-TRIBAL RB CENTER ALIGNED`,
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
-		price: 15000,
+		price: 20000,
       	imgData: [{ url: "/assets/neo-tribal-print-rb-center.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
@@ -294,7 +294,7 @@ export const productsData: ProductData[] = [
 		name: `NEO-TRIBAL RED ON BLACK`,
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
-		price: 15000,
+		price: 20000,
       	imgData: [{ url: "/assets/neo-tribal-print-rb.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
@@ -304,7 +304,7 @@ export const productsData: ProductData[] = [
 		name: `JIGGY UNBOTHERED LONG`,
 		for: ["MEN", "WOMEN"],
 		color: "BLACK",
-		price: 15000,
+		price: 20000,
       	imgData: [{ url: "/assets/jiggy-boy-long.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
