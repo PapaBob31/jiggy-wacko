@@ -12,7 +12,7 @@ export const productsData: ProductData[] = [
       id: "t6MFV",
       description: "Relaxed Fit Linen-Blend Shirt & High-Waisted Shorts Set",
       name: `JW SLICK 💋 WEARS`,
-      price: 20000,
+      price: 25000,
       imgData: [{url: "/assets/vest-1.webp", width: "1024", heigth: "1280"}],
       for: ["WOMEN"],
       sizes: ["S", "M", "L", "XL"],

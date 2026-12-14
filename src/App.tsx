@@ -491,7 +491,7 @@ export default function LandingPage() {
       id: "t6MFV",
       description: "Relaxed Fit Linen-Blend Shirt & High-Waisted Shorts Set",
       name: `JW SLICK 💋 WEARS`,
-      price: 20000,
+      price: 25000,
       imgUrl: "/assets/vest-1.webp",
       width: "1024",
       height: "1280",
