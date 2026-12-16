@@ -52,7 +52,7 @@ export const productsData: ProductData[] = [
 		name: `JIGGY LION PRINT JERSEY`,
 		for: ["MEN", "WOMEN"],
 		color: "RED",
-		price: 15000,
+		price: 35000,
       		imgData: [{ url: "/assets/lion-jersey.webp", width: "", heigth: "" }],
 		sizes: ["S", "M", "L", "XL", "2XL"]
 	},
